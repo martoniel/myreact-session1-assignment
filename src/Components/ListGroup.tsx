@@ -4,13 +4,11 @@ function ListGroup(){
         { id: 2, status: "Folder structure in React"},
         { id: 3, status: "JSX"},
         { id: 4, status: "Rendering lists"},
-        { id: 5, status: "conditional Rendering"},
-
-    ];
-
+        { id: 5, status: "conditional Rendering"},]
+    
     return (
     <>
-    <h1>React Project</h1>
+    <h2>React Project</h2>
     
         <ol>
            { List.map((result) => (
@@ -18,5 +16,6 @@ function ListGroup(){
             </li> ))}
         </ol>
     </>
-    )
-};
+    )}
+
+export default ListGroup;
